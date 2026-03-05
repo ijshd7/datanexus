@@ -1,0 +1,22 @@
+# Binary
+datanexus
+datanexus.exe
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.datanexus/
+
+# Test
+coverage.out
